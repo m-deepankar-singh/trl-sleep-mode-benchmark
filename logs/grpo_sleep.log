@@ -1,0 +1,176 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[data] 512 prompts; example gold answer: 72
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:09,  4.85it/s]Loading weights:  19%|█▉        | 64/338 [00:00<00:01, 254.63it/s]Loading weights:  33%|███▎      | 113/338 [00:00<00:00, 334.95it/s]Loading weights:  47%|████▋     | 159/338 [00:00<00:00, 377.22it/s]Loading weights:  62%|██████▏   | 209/338 [00:00<00:00, 405.79it/s]Loading weights:  75%|███████▌  | 255/338 [00:00<00:00, 417.46it/s]Loading weights:  93%|█████████▎| 315/338 [00:00<00:00, 457.51it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 385.33it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:10,  4.77it/s]Loading weights:  19%|█▉        | 65/338 [00:00<00:01, 258.08it/s]Loading weights:  36%|███▋      | 123/338 [00:00<00:00, 371.89it/s]Loading weights:  51%|█████     | 171/338 [00:00<00:00, 403.76it/s]Loading weights:  65%|██████▍   | 219/338 [00:00<00:00, 408.31it/s]Loading weights:  80%|███████▉  | 269/338 [00:00<00:00, 434.35it/s]Loading weights:  97%|█████████▋| 327/338 [00:00<00:00, 456.66it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 393.18it/s]
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.87it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.87it/s]
+
+2026-07-25 09:57:41,950 - INFO - autotuner.py:651 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-07-25 09:57:42,006 - INFO - autotuner.py:674 - flashinfer.jit: [Autotuner]: Autotuning process ends
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 4/5 [00:00<00:00, 39.39it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 36.89it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  25%|██▌       | 1/4 [00:00<00:00,  9.63it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 25.21it/s]
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+  0%|          | 0/20 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+
+[timing] step 1 wall 2.46s
+  5%|▌         | 1/20 [00:02<00:46,  2.47s/it]                                                5%|▌         | 1/20 [00:02<00:46,  2.47s/it]{'loss': '0', 'grad_norm': '0', 'learning_rate': '0', 'num_tokens': '1650', 'completions/mean_length': '103.2', 'completions/min_length': '51', 'completions/max_length': '207', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '103.2', 'completions/min_terminated_length': '51', 'completions/max_terminated_length': '207', 'rewards/reward_correct/mean': '2', 'rewards/reward_correct/std': '0', 'rewards/reward_format/mean': '0', 'rewards/reward_format/std': '0', 'reward': '2', 'reward_std': '0', 'frac_reward_zero_std': '1', 'sampling/sampling_logp_difference/mean': '0.01033', 'sampling/sampling_logp_difference/max': '0.2314', 'sampling/importance_sampling_ratio/min': '0.5948', 'sampling/importance_sampling_ratio/mean': '0.9377', 'sampling/importance_sampling_ratio/max': '1.807', 'kl': '0', 'entropy': '0.36', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '2.389', 'epoch': '0.001953'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+
+[timing] step 2 wall 1.72s
+ 10%|█         | 2/20 [00:04<00:36,  2.04s/it]                                               10%|█         | 2/20 [00:04<00:36,  2.04s/it]{'loss': '-0.3136', 'grad_norm': '7.08', 'learning_rate': '5e-07', 'num_tokens': '3661', 'completions/mean_length': '127.4', 'completions/min_length': '4', 'completions/max_length': '204', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '127.4', 'completions/min_terminated_length': '4', 'completions/max_terminated_length': '204', 'rewards/reward_correct/mean': '0.25', 'rewards/reward_correct/std': '0.7071', 'rewards/reward_format/mean': '0.1', 'rewards/reward_format/std': '0.1069', 'reward': '0.35', 'reward_std': '0.674', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01752', 'sampling/sampling_logp_difference/max': '0.2672', 'sampling/importance_sampling_ratio/min': '0.6255', 'sampling/importance_sampling_ratio/mean': '0.8537', 'sampling/importance_sampling_ratio/max': '1.193', 'kl': '0', 'entropy': '0.768', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.685', 'epoch': '0.003906'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+
+[timing] step 3 wall 2.05s
+ 15%|█▌        | 3/20 [00:06<00:35,  2.06s/it]                                               15%|█▌        | 3/20 [00:06<00:35,  2.06s/it]{'loss': '-0.5526', 'grad_norm': '5.949', 'learning_rate': '1e-06', 'num_tokens': '5630', 'completions/mean_length': '130.1', 'completions/min_length': '13', 'completions/max_length': '256', 'completions/clipped_ratio': '0.125', 'completions/mean_terminated_length': '112.1', 'completions/min_terminated_length': '13', 'completions/max_terminated_length': '256', 'rewards/reward_correct/mean': '1.25', 'rewards/reward_correct/std': '1.035', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '1.275', 'reward_std': '1.002', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01128', 'sampling/sampling_logp_difference/max': '0.292', 'sampling/importance_sampling_ratio/min': '0.3733', 'sampling/importance_sampling_ratio/mean': '0.9998', 'sampling/importance_sampling_ratio/max': '1.586', 'kl': '0.0003772', 'entropy': '0.3902', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '2.014', 'epoch': '0.005859'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+
+[timing] step 4 wall 1.95s
+ 20%|██        | 4/20 [00:08<00:32,  2.03s/it]                                               20%|██        | 4/20 [00:08<00:32,  2.03s/it]{'loss': '-0.1233', 'grad_norm': '4.659', 'learning_rate': '9.444e-07', 'num_tokens': '7745', 'completions/mean_length': '165.4', 'completions/min_length': '78', 'completions/max_length': '256', 'completions/clipped_ratio': '0.25', 'completions/mean_terminated_length': '135.2', 'completions/min_terminated_length': '78', 'completions/max_terminated_length': '190', 'rewards/reward_correct/mean': '0.75', 'rewards/reward_correct/std': '1.035', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '0.8', 'reward_std': '1.053', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01067', 'sampling/sampling_logp_difference/max': '0.2953', 'sampling/importance_sampling_ratio/min': '0.6299', 'sampling/importance_sampling_ratio/mean': '1.065', 'sampling/importance_sampling_ratio/max': '1.539', 'kl': '0.0003788', 'entropy': '0.4806', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.913', 'epoch': '0.007812'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.49it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+
+[timing] step 5 wall 1.88s
+ 25%|██▌       | 5/20 [00:10<00:29,  1.99s/it]                                               25%|██▌       | 5/20 [00:10<00:29,  1.99s/it]{'loss': '-0.6802', 'grad_norm': '7.609', 'learning_rate': '8.889e-07', 'num_tokens': '9117', 'completions/mean_length': '79.5', 'completions/min_length': '36', 'completions/max_length': '237', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '79.5', 'completions/min_terminated_length': '36', 'completions/max_terminated_length': '237', 'rewards/reward_correct/mean': '0.5', 'rewards/reward_correct/std': '0.9258', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '0.55', 'reward_std': '0.8992', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.0134', 'sampling/sampling_logp_difference/max': '0.3007', 'sampling/importance_sampling_ratio/min': '0.7136', 'sampling/importance_sampling_ratio/mean': '0.9939', 'sampling/importance_sampling_ratio/max': '1.306', 'kl': '0.0003424', 'entropy': '0.4596', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.849', 'epoch': '0.009766'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.47it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.47it/s]
+
+[timing] step 6 wall 1.25s
+ 30%|███       | 6/20 [00:11<00:24,  1.75s/it]                                               30%|███       | 6/20 [00:11<00:24,  1.75s/it]{'loss': '-0.228', 'grad_norm': '9.063', 'learning_rate': '8.333e-07', 'num_tokens': '1.019e+04', 'completions/mean_length': '54.12', 'completions/min_length': '30', 'completions/max_length': '76', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '54.12', 'completions/min_terminated_length': '30', 'completions/max_terminated_length': '76', 'rewards/reward_correct/mean': '1.75', 'rewards/reward_correct/std': '0.7071', 'rewards/reward_format/mean': '0', 'rewards/reward_format/std': '0', 'reward': '1.75', 'reward_std': '0.7071', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.011', 'sampling/sampling_logp_difference/max': '0.4415', 'sampling/importance_sampling_ratio/min': '0.9342', 'sampling/importance_sampling_ratio/mean': '1.214', 'sampling/importance_sampling_ratio/max': '1.583', 'kl': '0.0004515', 'entropy': '0.3245', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.239', 'epoch': '0.01172'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.51it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+
+[timing] step 7 wall 1.87s
+ 35%|███▌      | 7/20 [00:13<00:23,  1.80s/it]                                               35%|███▌      | 7/20 [00:13<00:23,  1.80s/it]{'loss': '-0.4144', 'grad_norm': '8.844', 'learning_rate': '7.778e-07', 'num_tokens': '1.193e+04', 'completions/mean_length': '136', 'completions/min_length': '4', 'completions/max_length': '243', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '136', 'completions/min_terminated_length': '4', 'completions/max_terminated_length': '243', 'rewards/reward_correct/mean': '1', 'rewards/reward_correct/std': '1.069', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '1.05', 'reward_std': '1.018', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01163', 'sampling/sampling_logp_difference/max': '0.2133', 'sampling/importance_sampling_ratio/min': '0.6946', 'sampling/importance_sampling_ratio/mean': '1.289', 'sampling/importance_sampling_ratio/max': '2.151', 'kl': '0.000375', 'entropy': '0.471', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.837', 'epoch': '0.01367'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.49it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.49it/s]
+
+[timing] step 8 wall 1.38s
+ 40%|████      | 8/20 [00:14<00:20,  1.68s/it]                                               40%|████      | 8/20 [00:14<00:20,  1.68s/it]{'loss': '-0.3068', 'grad_norm': '7.901', 'learning_rate': '7.222e-07', 'num_tokens': '1.293e+04', 'completions/mean_length': '51', 'completions/min_length': '3', 'completions/max_length': '129', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '51', 'completions/min_terminated_length': '3', 'completions/max_terminated_length': '129', 'rewards/reward_correct/mean': '1.75', 'rewards/reward_correct/std': '0.7071', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '1.8', 'reward_std': '0.7329', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01652', 'sampling/sampling_logp_difference/max': '0.3953', 'sampling/importance_sampling_ratio/min': '0.6536', 'sampling/importance_sampling_ratio/mean': '0.9788', 'sampling/importance_sampling_ratio/max': '1.335', 'kl': '0.000646', 'entropy': '0.5044', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.356', 'epoch': '0.01562'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+
+[timing] step 9 wall 2.04s
+ 45%|████▌     | 9/20 [00:16<00:19,  1.81s/it]                                               45%|████▌     | 9/20 [00:16<00:19,  1.81s/it]{'loss': '-0.01453', 'grad_norm': '4.14', 'learning_rate': '6.667e-07', 'num_tokens': '1.484e+04', 'completions/mean_length': '150.8', 'completions/min_length': '72', 'completions/max_length': '256', 'completions/clipped_ratio': '0.25', 'completions/mean_terminated_length': '115.7', 'completions/min_terminated_length': '72', 'completions/max_terminated_length': '168', 'rewards/reward_correct/mean': '0.75', 'rewards/reward_correct/std': '1.035', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '0.8', 'reward_std': '0.9971', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01009', 'sampling/sampling_logp_difference/max': '0.4591', 'sampling/importance_sampling_ratio/min': '0.4715', 'sampling/importance_sampling_ratio/mean': '0.9002', 'sampling/importance_sampling_ratio/max': '1.468', 'kl': '0.0005244', 'entropy': '0.3603', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '2.008', 'epoch': '0.01758'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+
+[timing] step 10 wall 1.93s
+ 50%|█████     | 10/20 [00:18<00:18,  1.86s/it]                                                50%|█████     | 10/20 [00:18<00:18,  1.86s/it]{'loss': '0.1889', 'grad_norm': '2.659', 'learning_rate': '6.111e-07', 'num_tokens': '1.72e+04', 'completions/mean_length': '188.1', 'completions/min_length': '37', 'completions/max_length': '256', 'completions/clipped_ratio': '0.5', 'completions/mean_terminated_length': '120.2', 'completions/min_terminated_length': '37', 'completions/max_terminated_length': '205', 'rewards/reward_correct/mean': '0.5', 'rewards/reward_correct/std': '0.9258', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '0.525', 'reward_std': '0.913', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.009202', 'sampling/sampling_logp_difference/max': '0.2108', 'sampling/importance_sampling_ratio/min': '0.5795', 'sampling/importance_sampling_ratio/mean': '0.9268', 'sampling/importance_sampling_ratio/max': '2.162', 'kl': '0.0003499', 'entropy': '0.4077', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.899', 'epoch': '0.01953'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.48it/s]
+
+[timing] step 11 wall 1.97s
+ 55%|█████▌    | 11/20 [00:20<00:17,  1.90s/it]                                                55%|█████▌    | 11/20 [00:20<00:17,  1.90s/it]{'loss': '0.1709', 'grad_norm': '6.03', 'learning_rate': '5.556e-07', 'num_tokens': '1.928e+04', 'completions/mean_length': '171.1', 'completions/min_length': '78', 'completions/max_length': '256', 'completions/clipped_ratio': '0.125', 'completions/mean_terminated_length': '159', 'completions/min_terminated_length': '78', 'completions/max_terminated_length': '224', 'rewards/reward_correct/mean': '1.25', 'rewards/reward_correct/std': '1.035', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '1.3', 'reward_std': '1.025', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.0116', 'sampling/sampling_logp_difference/max': '0.2449', 'sampling/importance_sampling_ratio/min': '0.7372', 'sampling/importance_sampling_ratio/mean': '1.207', 'sampling/importance_sampling_ratio/max': '1.661', 'kl': '0.0005421', 'entropy': '0.4883', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.936', 'epoch': '0.02148'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.42it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.42it/s]
+
+[timing] step 12 wall 2.04s
+ 60%|██████    | 12/20 [00:22<00:15,  1.96s/it]                                                60%|██████    | 12/20 [00:22<00:15,  1.96s/it]{'loss': '-0.119', 'grad_norm': '5.328', 'learning_rate': '5e-07', 'num_tokens': '2.095e+04', 'completions/mean_length': '122.5', 'completions/min_length': '74', 'completions/max_length': '256', 'completions/clipped_ratio': '0.125', 'completions/mean_terminated_length': '103.4', 'completions/min_terminated_length': '74', 'completions/max_terminated_length': '124', 'rewards/reward_correct/mean': '0.5', 'rewards/reward_correct/std': '0.9258', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '0.525', 'reward_std': '0.913', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.016', 'sampling/sampling_logp_difference/max': '0.28', 'sampling/importance_sampling_ratio/min': '0.4047', 'sampling/importance_sampling_ratio/mean': '1.2', 'sampling/importance_sampling_ratio/max': '2.034', 'kl': '0.000558', 'entropy': '0.5959', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '2.008', 'epoch': '0.02344'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.45it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.45it/s]
+
+[timing] step 13 wall 1.46s
+ 65%|██████▌   | 13/20 [00:24<00:12,  1.82s/it]                                                65%|██████▌   | 13/20 [00:24<00:12,  1.82s/it]{'loss': '0.5723', 'grad_norm': '5.578', 'learning_rate': '4.444e-07', 'num_tokens': '2.238e+04', 'completions/mean_length': '84.62', 'completions/min_length': '45', 'completions/max_length': '149', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '84.62', 'completions/min_terminated_length': '45', 'completions/max_terminated_length': '149', 'rewards/reward_correct/mean': '1', 'rewards/reward_correct/std': '1.069', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '1.05', 'reward_std': '1.073', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01205', 'sampling/sampling_logp_difference/max': '0.4736', 'sampling/importance_sampling_ratio/min': '0.4036', 'sampling/importance_sampling_ratio/mean': '0.9584', 'sampling/importance_sampling_ratio/max': '1.745', 'kl': '0.0005218', 'entropy': '0.3233', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.433', 'epoch': '0.02539'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.43it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.43it/s]
+
+[timing] step 14 wall 2.00s
+ 70%|███████   | 14/20 [00:26<00:11,  1.89s/it]                                                70%|███████   | 14/20 [00:26<00:11,  1.89s/it]{'loss': '6.584e-06', 'grad_norm': '0.005676', 'learning_rate': '3.889e-07', 'num_tokens': '2.489e+04', 'completions/mean_length': '197.1', 'completions/min_length': '65', 'completions/max_length': '256', 'completions/clipped_ratio': '0.375', 'completions/mean_terminated_length': '161.8', 'completions/min_terminated_length': '65', 'completions/max_terminated_length': '248', 'rewards/reward_correct/mean': '0', 'rewards/reward_correct/std': '0', 'rewards/reward_format/mean': '0', 'rewards/reward_format/std': '0', 'reward': '0', 'reward_std': '0', 'frac_reward_zero_std': '1', 'sampling/sampling_logp_difference/mean': '0.01517', 'sampling/sampling_logp_difference/max': '0.3625', 'sampling/importance_sampling_ratio/min': '0', 'sampling/importance_sampling_ratio/mean': '0.7055', 'sampling/importance_sampling_ratio/max': '0.9415', 'kl': '0.0006584', 'entropy': '0.6248', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.97', 'epoch': '0.02734'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.49it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.49it/s]
+
+[timing] step 15 wall 1.95s
+ 75%|███████▌  | 15/20 [00:28<00:09,  1.92s/it]                                                75%|███████▌  | 15/20 [00:28<00:09,  1.92s/it]{'loss': '0.1275', 'grad_norm': '6.1', 'learning_rate': '3.333e-07', 'num_tokens': '2.685e+04', 'completions/mean_length': '147.4', 'completions/min_length': '51', 'completions/max_length': '256', 'completions/clipped_ratio': '0.25', 'completions/mean_terminated_length': '111.2', 'completions/min_terminated_length': '51', 'completions/max_terminated_length': '163', 'rewards/reward_correct/mean': '0.25', 'rewards/reward_correct/std': '0.7071', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '0.275', 'reward_std': '0.7005', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01473', 'sampling/sampling_logp_difference/max': '0.5811', 'sampling/importance_sampling_ratio/min': '0.7427', 'sampling/importance_sampling_ratio/mean': '1.232', 'sampling/importance_sampling_ratio/max': '1.885', 'kl': '0.0007417', 'entropy': '0.483', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.915', 'epoch': '0.0293'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.34it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.34it/s]
+
+[timing] step 16 wall 1.79s
+ 80%|████████  | 16/20 [00:30<00:07,  1.89s/it]                                                80%|████████  | 16/20 [00:30<00:07,  1.89s/it]{'loss': '0.2375', 'grad_norm': '8.195', 'learning_rate': '2.778e-07', 'num_tokens': '2.874e+04', 'completions/mean_length': '94.12', 'completions/min_length': '5', 'completions/max_length': '207', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '94.12', 'completions/min_terminated_length': '5', 'completions/max_terminated_length': '207', 'rewards/reward_correct/mean': '1.25', 'rewards/reward_correct/std': '1.035', 'rewards/reward_format/mean': '0.075', 'rewards/reward_format/std': '0.1035', 'reward': '1.325', 'reward_std': '1.047', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01978', 'sampling/sampling_logp_difference/max': '0.7054', 'sampling/importance_sampling_ratio/min': '0.3443', 'sampling/importance_sampling_ratio/mean': '0.8184', 'sampling/importance_sampling_ratio/max': '1.405', 'kl': '0.001684', 'entropy': '0.658', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.76', 'epoch': '0.03125'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.31it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.31it/s]
+
+[timing] step 17 wall 2.01s
+ 85%|████████▌ | 17/20 [00:32<00:05,  1.94s/it]                                                85%|████████▌ | 17/20 [00:32<00:05,  1.94s/it]{'loss': '0.1675', 'grad_norm': '6.35', 'learning_rate': '2.222e-07', 'num_tokens': '3.048e+04', 'completions/mean_length': '116.8', 'completions/min_length': '77', 'completions/max_length': '200', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '116.8', 'completions/min_terminated_length': '77', 'completions/max_terminated_length': '200', 'rewards/reward_correct/mean': '2', 'rewards/reward_correct/std': '0', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '2.025', 'reward_std': '0.07071', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01411', 'sampling/sampling_logp_difference/max': '0.2912', 'sampling/importance_sampling_ratio/min': '0.5514', 'sampling/importance_sampling_ratio/mean': '1.208', 'sampling/importance_sampling_ratio/max': '1.727', 'kl': '0.0006896', 'entropy': '0.4401', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.978', 'epoch': '0.0332'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.44it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.44it/s]
+
+[timing] step 18 wall 2.01s
+ 90%|█████████ | 18/20 [00:34<00:03,  1.97s/it]                                                90%|█████████ | 18/20 [00:34<00:03,  1.97s/it]{'loss': '-0.6466', 'grad_norm': '7.193', 'learning_rate': '1.667e-07', 'num_tokens': '3.174e+04', 'completions/mean_length': '61.62', 'completions/min_length': '8', 'completions/max_length': '251', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '61.62', 'completions/min_terminated_length': '8', 'completions/max_terminated_length': '251', 'rewards/reward_correct/mean': '1.5', 'rewards/reward_correct/std': '0.9258', 'rewards/reward_format/mean': '0.125', 'rewards/reward_format/std': '0.1035', 'reward': '1.625', 'reward_std': '0.8844', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.02291', 'sampling/sampling_logp_difference/max': '0.7593', 'sampling/importance_sampling_ratio/min': '0.3082', 'sampling/importance_sampling_ratio/mean': '1.013', 'sampling/importance_sampling_ratio/max': '2.401', 'kl': '0.003041', 'entropy': '0.372', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.973', 'epoch': '0.03516'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.46it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.45it/s]
+
+[timing] step 19 wall 1.96s
+ 95%|█████████▌| 19/20 [00:36<00:01,  1.98s/it]                                                95%|█████████▌| 19/20 [00:36<00:01,  1.98s/it]{'loss': '0.1538', 'grad_norm': '6.823', 'learning_rate': '1.111e-07', 'num_tokens': '3.327e+04', 'completions/mean_length': '103.1', 'completions/min_length': '41', 'completions/max_length': '252', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '103.1', 'completions/min_terminated_length': '41', 'completions/max_terminated_length': '252', 'rewards/reward_correct/mean': '1', 'rewards/reward_correct/std': '1.069', 'rewards/reward_format/mean': '0.05', 'rewards/reward_format/std': '0.09258', 'reward': '1.05', 'reward_std': '1.125', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01938', 'sampling/sampling_logp_difference/max': '0.3546', 'sampling/importance_sampling_ratio/min': '0.4295', 'sampling/importance_sampling_ratio/mean': '1.021', 'sampling/importance_sampling_ratio/max': '1.716', 'kl': '0.001023', 'entropy': '0.5479', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.93', 'epoch': '0.03711'}
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[A
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+[ALoading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  2.50it/s]
+
+[timing] step 20 wall 1.91s
+100%|██████████| 20/20 [00:38<00:00,  1.97s/it]                                               100%|██████████| 20/20 [00:38<00:00,  1.97s/it]                                               100%|██████████| 20/20 [00:38<00:00,  1.97s/it]100%|██████████| 20/20 [00:38<00:00,  1.92s/it]
+{'loss': '0.3369', 'grad_norm': '2.526', 'learning_rate': '5.556e-08', 'num_tokens': '3.573e+04', 'completions/mean_length': '209.8', 'completions/min_length': '123', 'completions/max_length': '256', 'completions/clipped_ratio': '0.5', 'completions/mean_terminated_length': '163.5', 'completions/min_terminated_length': '123', 'completions/max_terminated_length': '244', 'rewards/reward_correct/mean': '0.25', 'rewards/reward_correct/std': '0.7071', 'rewards/reward_format/mean': '0.025', 'rewards/reward_format/std': '0.07071', 'reward': '0.275', 'reward_std': '0.7005', 'frac_reward_zero_std': '0', 'sampling/sampling_logp_difference/mean': '0.01414', 'sampling/sampling_logp_difference/max': '0.2175', 'sampling/importance_sampling_ratio/min': '0.5994', 'sampling/importance_sampling_ratio/mean': '1.143', 'sampling/importance_sampling_ratio/max': '2.289', 'kl': '0.0005754', 'entropy': '0.6084', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '1.882', 'epoch': '0.03906'}
+{'train_runtime': '38.4', 'train_samples_per_second': '4.166', 'train_steps_per_second': '0.521', 'train_loss': '-0.07218', 'epoch': '0.03906'}
+[rank0]:[W725 09:58:31.312167151 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
